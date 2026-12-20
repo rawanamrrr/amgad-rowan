@@ -1,3 +1,4 @@
+import ringsIllustration from "@/assets/rings-illustration.png";
 import { Reveal } from "@/components/Reveal";
 import { RoyalOrnament } from "@/components/RoyalOrnament";
 import { useLanguage } from "@/i18n";
@@ -17,7 +18,7 @@ export const WeddingFooter = () => {
       <Reveal>
         <div className="items-center box-border caret-transparent flex flex-col min-h-[auto] min-w-[auto] opacity-100 outline-[3px] transform-none pt-2 text-[#4a1e1d] md:opacity-0 md:translate-y-5">
           <img
-            src="https://c.animaapp.com/sYECYRLIChBJxO67a5WNpw/assets/rings-illustration-tO3OeALU.png"
+            src={ringsIllustration}
             alt="Rings"
             className="box-border caret-transparent max-w-full min-h-[auto] min-w-[auto] outline-[3px] w-24 mb-4 mx-auto"
           />

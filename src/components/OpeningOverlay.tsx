@@ -12,7 +12,10 @@ export const OpeningOverlay = ({ onStart }: { onStart?: () => void }) => {
   const [closing, setClosing] = useState(false);
   const [closed, setClosed] = useState(false);
 
+  const closedRef = useRef(false);
   const close = () => {
+    if (closedRef.current) return;
+    closedRef.current = true;
     setClosing(true);
     window.dispatchEvent(new Event(INTRO_FINISHED_EVENT));
   };
@@ -20,9 +23,28 @@ export const OpeningOverlay = ({ onStart }: { onStart?: () => void }) => {
   // Fade the overlay out before removing it.
   useEffect(() => {
     if (!closing) return;
-    const id = window.setTimeout(() => setClosed(true), 700);
+    const id = window.setTimeout(() => setClosed(true), 450);
     return () => window.clearTimeout(id);
   }, [closing]);
+
+  // Never keep guests waiting: if the video hasn't started within 0.8s of the
+  // tap (slow phone connection), open straight away; and never longer than 2.5s.
+  useEffect(() => {
+    if (!started) return;
+    const stall = window.setTimeout(() => {
+      if (!videoRef.current || videoRef.current.paused || videoRef.current.currentTime === 0) close();
+    }, 800);
+    const cap = window.setTimeout(close, 2500);
+    return () => {
+      window.clearTimeout(stall);
+      window.clearTimeout(cap);
+    };
+  }, [started]);
+
+  // Ask the browser to fetch the intro video right away (some phones ignore preload).
+  useEffect(() => {
+    videoRef.current?.load();
+  }, []);
 
   if (closed) return null;
 
@@ -43,7 +65,7 @@ export const OpeningOverlay = ({ onStart }: { onStart?: () => void }) => {
     <div
       onClick={start}
       onTouchStart={start}
-      className={`cursor-pointer transition-opacity duration-700 ${closing ? "pointer-events-none opacity-0" : "opacity-100"} fixed bg-white box-border caret-transparent outline-[3px] z-50 inset-0`}
+      className={`cursor-pointer transition-opacity duration-[450ms] ${closing ? "pointer-events-none opacity-0" : "opacity-100"} fixed bg-white box-border caret-transparent outline-[3px] z-50 inset-0`}
     >
       <video
         ref={videoRef}

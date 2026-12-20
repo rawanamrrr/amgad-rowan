@@ -1,3 +1,4 @@
+import busIllustration from "@/assets/bus-illustration.png";
 import { useLanguage } from "@/i18n";
 export const TransportSection = () => {
   const { t } = useLanguage();
@@ -21,7 +22,7 @@ export const TransportSection = () => {
             </p>
           </div>
           <img
-            src="https://c.animaapp.com/sYECYRLIChBJxO67a5WNpw/assets/bus-illustration-eVtX45sg.png"
+            src={busIllustration}
             alt="Ilustración de autobús"
             className="box-border caret-transparent max-w-full outline-[3px] w-56 mb-6 mx-auto"
           />

@@ -1,3 +1,4 @@
+import rsvpArrowIcon from "@/assets/rsvp-arrow-icon.svg";
 import { Reveal } from "@/components/Reveal";
 import { useLanguage } from "@/i18n";
 
@@ -10,7 +11,7 @@ export const HeroRsvpButton = () => {
       </span>
       <div className="animate-soft-bounce box-border caret-transparent min-h-[auto] min-w-[auto] outline-[3px] translate-y-[6.07107px] md:translate-y-[7.99287px]">
         <img
-          src="https://c.animaapp.com/sYECYRLIChBJxO67a5WNpw/assets/icon-2.svg"
+          src={rsvpArrowIcon}
           alt="Icon"
           className="box-border caret-transparent h-5 outline-[3px] w-5"
         />
