@@ -64,7 +64,7 @@ export const buildRsvpEmail = ({ name, attending, guests, message, hasDrawing, s
         <tr>
           <td style="background:${GREEN};border-radius:14px 14px 0 0;padding:30px 28px;text-align:center;">
             <div style="font:12px ${SERIF};letter-spacing:3px;text-transform:uppercase;color:#cfd6bf;">New RSVP</div>
-            <div style="margin-top:8px;font:italic 30px ${SERIF};color:#ffffff;">Mahmoud &amp; Yara</div>
+            <div style="margin-top:8px;font:italic 30px ${SERIF};color:#ffffff;">Amgad &amp; Rowan</div>
           </td>
         </tr>
         <tr>
@@ -91,7 +91,7 @@ export const buildRsvpEmail = ({ name, attending, guests, message, hasDrawing, s
 </html>`;
 
   const text = [
-    "New RSVP - Mahmoud & Yara",
+    "New RSVP - Amgad & Rowan",
     "",
     `Name: ${name}`,
     `Attending: ${yes ? "Yes" : "No"}`,
