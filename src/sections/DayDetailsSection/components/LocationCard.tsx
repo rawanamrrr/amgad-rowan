@@ -33,7 +33,7 @@ export const LocationCard = () => {
         )}
         <iframe
           title="Palestine Montaza hotel, Alexandria"
-          src="https://maps.google.com/maps?q=31.2887,30.0160&z=16&output=embed"
+          src="https://maps.google.com/maps?q=Palestine+Montaza+hotel+Alexandria&z=16&output=embed"
           loading="eager"
           onLoad={() => setMapLoaded(true)}
           referrerPolicy="no-referrer-when-downgrade"
