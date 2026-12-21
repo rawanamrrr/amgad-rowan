@@ -1,5 +1,6 @@
 import { Reveal } from "@/components/Reveal";
 import { useLanguage } from "@/i18n";
+import { EntranceQr } from "@/sections/DayDetailsSection/components/EntranceQr";
 import champagne from "@/assets/champagne.png";
 import couplePhoto from "@/assets/rsvp-couple-photo.jpg";
 import { LocationCard } from "@/sections/DayDetailsSection/components/LocationCard";
@@ -58,6 +59,11 @@ export const DayDetailsSection = () => {
           </Reveal>
           <Reveal delay={0.15}>
             <LocationActions />
+          </Reveal>
+          <Reveal delay={0.1}>
+            <div className="mt-14">
+              <EntranceQr variant={4} />
+            </div>
           </Reveal>
         </div>
       </div>
