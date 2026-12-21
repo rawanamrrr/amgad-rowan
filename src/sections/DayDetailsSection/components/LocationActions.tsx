@@ -1,7 +1,7 @@
 import { CalendarDays, MapPin } from "lucide-react";
 import { useLanguage } from "@/i18n";
 
-const mapsUrl = "https://maps.app.goo.gl/rtptFjcBzcZFQNDN7?g_st=ic";
+const mapsUrl = "https://maps.app.goo.gl/rXhhK5eqM47AwR7a7";
 // .ics file: opens in the phone's own calendar app (Apple Calendar, Samsung, etc.).
 // Times are in UTC: 6:00 PM-12:00 AM Cairo time (UTC+2) on Friday 25 Dec 2026.
 const CRLF = String.fromCharCode(13, 10);
@@ -16,7 +16,7 @@ const icsLines = [
   "DTSTART:20261225T160000Z",
   "DTEND:20261225T220000Z",
   "SUMMARY:Wedding - Amgad Sultan & Rowan Sanad",
-  "LOCATION:Haramlek Hall, Rixos Montazah, Alexandria",
+  "LOCATION:Palestine Montaza hotel, Alexandria",
   "BEGIN:VALARM",
   "TRIGGER:-P1D",
   "ACTION:DISPLAY",

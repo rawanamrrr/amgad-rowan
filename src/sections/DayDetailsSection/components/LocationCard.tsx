@@ -21,7 +21,7 @@ export const LocationCard = () => {
       </p>
       <img
         src={haramlekSketch}
-        alt="Haramlek Palace, Rixos Montazah"
+        alt="Palestine Montaza hotel"
         className="mx-auto mb-5 w-full max-w-[300px] opacity-90"
       />
       <div className="relative h-44 w-full overflow-hidden rounded-lg bg-[#f3ebe4]">
@@ -32,7 +32,7 @@ export const LocationCard = () => {
           />
         )}
         <iframe
-          title="Haramlek Hall, Rixos Montazah, Alexandria"
+          title="Palestine Montaza hotel, Alexandria"
           src="https://maps.google.com/maps?q=31.2887,30.0160&z=16&output=embed"
           loading="eager"
           onLoad={() => setMapLoaded(true)}
